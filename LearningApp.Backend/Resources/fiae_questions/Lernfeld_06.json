@@ -1,0 +1,552 @@
+[
+  {
+    "Caption": "Was ist ein Incident im IT-Service?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Reguläre Rechnung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Neuer Lizenzvertrag",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ungeplante Dienstunterbrechung oder Qualitätsminderung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Geplante Schulung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Service Request?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Ein Datenbankindex",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Anfrage nach einer regulären Serviceleistung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Zwingend ein Sicherheitsangriff",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Immer ein Hardwaredefekt",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was beschreibt ein SLA?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "CPU-Architektur",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Private Urlaubsplanung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Vereinbarte Servicequalität und Leistungsziele",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Quellcodeformatierung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Faktoren bestimmen häufig Ticketpriorität?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Auswirkung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Alphabetische Reihenfolge des Namens",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dringlichkeit",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Farbe des Tickets",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was gehört in ein Störungsticket?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Unbelegte Schuldzuweisungen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Klartextpasswort des Kunden",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Zeitpunkt und betroffene Systeme",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Fehlerbeschreibung",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine Eskalation?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Weitergabe an geeignete Zuständigkeit oder höhere Ebene",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Löschen eines Tickets",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ignorieren eines Fehlers",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Neustart ohne Dokumentation",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Workaround?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Eine Vertragsstrafe",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Garantierte Ursachenbeseitigung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein endgültiger Testbericht",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Vorläufige Umgehung einer Störung",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was unterscheidet Problem Management von Incident Management?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Problem Management untersucht zugrunde liegende Ursachen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Problem Management verbietet Workarounds",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Beide sind identisch",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Incident Management dient ausschließlich dem Einkauf",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Frage hilft bei der Fehlereingrenzung?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Wie lautet Ihr Passwort?",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Welche Farbe hat Ihr Lieblingsauto?",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Warum sind Sie schuld?",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Seit wann tritt der Fehler auf?",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Informationen helfen bei der Reproduktion?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Konkrete Schritte",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Umgebung und Version",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Zufällige Kundennummer ohne Bezug",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Private Kontodaten",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Nutzen einer Wissensdatenbank?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Alle Tickets automatisch lösen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Bekannte Lösungen wiederverwenden",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Sicherheitsupdates ersetzen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle Mitarbeiter ersetzen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was sollte vor einem riskanten Eingriff geschehen?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Rückfallplan vorbereiten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Auswirkungen prüfen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Backups löschen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Kunden grundsätzlich nicht informieren",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet First-Level-Support typischerweise?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Hardwareproduktion",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ausschließlich Softwarearchitektur",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Erste Anlaufstelle für Serviceanfragen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Gerichtliche Vertragsprüfung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine Reaktionszeit im SLA?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Immer Zeit bis zur vollständigen Lösung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dauer der Ausbildung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Lebensdauer des Servers",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Zeit bis zur vereinbarten ersten Reaktion",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Kommunikation ist bei Verzögerung sinnvoll?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Ungeprüfte Termine garantieren",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Realistischen Zwischenstand mitteilen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Erfolg vortäuschen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ticket kommentarlos schließen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was gehört zum Ticketabschluss?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Lösung dokumentieren",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ergebnis nach Prozess bestätigen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Passwort veröffentlichen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Fehlerhistorie vernichten",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Ein Dienst ist in 100 Stunden 2 Stunden ausgefallen. Verfügbarkeit ohne Ausschlüsse?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "100 Prozent",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "2 Prozent",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "99,8 Prozent",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "98 Prozent",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme hilft bei wiederkehrenden Störungen?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Ursachenanalyse",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Jedes Ticket ohne Prüfung schließen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Priorität immer senken",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle Protokolle löschen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine funktionale Eskalation?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Weitergabe an fachlich geeignete Spezialisten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Löschen des Benutzerkontos",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Erhöhung der Bildschirmhelligkeit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Änderung der Rechnungsadresse",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Daten sollten bei Fernwartung geschützt werden?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Öffentliche Produktnamen grundsätzlich geheim halten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Allgemein bekannte Portnummern geheim halten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Zugangsdaten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Personenbezogene Kundendaten",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein geeignetes Vorgehen bei unbekannter Fehlermeldung?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Sofort alle Systeme neu installieren",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Meldung erfassen und gezielt recherchieren",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Meldung erfinden",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Fehler ignorieren",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Kennzahl misst durchschnittliche Lösungsdauer?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Anzahl der SQL-Spalten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Mittlere Zeit bis zur Lösung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Anzahl der Monitore",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "CPU-Takt",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was sollte bei einer geplanten Wartung abgestimmt werden?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Zufällige IP-Adressen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Wartungsfenster",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Betroffene Dienste",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Private Freizeit aller Kunden",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist aktives Zuhören im Support?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Verständnis durch Rückfragen prüfen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Kunden ständig unterbrechen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Standardtexte vorlesen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Probleme grundsätzlich bestreiten",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist bei mehreren gleichzeitigen Tickets sinnvoll?",
+    "Category": "Lernfeld 06",
+    "Answers": [
+      {
+        "Caption": "Nach vereinbarten Prioritätsregeln bearbeiten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Immer das älteste ignorieren",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Immer das kürzeste Ticket zuerst",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Zufällig löschen",
+        "IsCorrect": false
+      }
+    ]
+  }
+]

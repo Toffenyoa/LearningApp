@@ -1,0 +1,552 @@
+[
+  {
+    "Caption": "Welche klassischen Schutzziele hat Informationssicherheit?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Verfügbarkeit",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Beliebige Veröffentlichung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Integrität",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Vertraulichkeit",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet Vertraulichkeit?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Daten sind immer öffentlich",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Daten sind immer komprimiert",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Daten sind immer erreichbar",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Berechtigte erhalten Zugriff",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet Integrität?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Garantierte Geheimhaltung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Unbegrenzter Speicher",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Hohe Bildschirmhelligkeit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Schutz vor unzulässiger Veränderung",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet Verfügbarkeit?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Informationen sind bei Bedarf nutzbar",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Daten sind unveränderlich",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Jeder darf alles lesen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle Dateien sind öffentlich",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme verbessert Verfügbarkeit?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Einziger ungesicherter Datenträger",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Redundanz",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Entfernen aller Backups",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Getestete Wiederherstellung",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine Bedrohung?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Ein Dateiformat",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein möglicher schädigender Einfluss",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ein Benutzerrecht",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Eine garantierte Sicherheitsmaßnahme",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine Schwachstelle?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Eine ausnutzbare Schwäche",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ein Schutzziel",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein erfolgreiches Backup",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein Lizenzvertrag",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Faktoren bestimmen häufig das Risiko?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Eintrittswahrscheinlichkeit",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Monitorgröße",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Schadensausmaß",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Dateiendung allein",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist Phishing?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Komprimierung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Lastverteilung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Täuschung zur Erlangung sensibler Informationen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Reguläre Datensicherung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist das Least-Privilege-Prinzip?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Rechte niemals überprüfen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle Konten gemeinsam nutzen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur notwendige Rechte vergeben",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Allen Administratorrechte geben",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Faktoren kombiniert echte Mehrfaktorauthentifizierung?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Zwei Passwörter",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Benutzername und E-Mail-Adresse",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Passwort und Hardware-Sicherheitsschlüssel",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Zwei Sicherheitsfragen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme schützt gespeicherte Passwörter?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Klartextspeicherung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Gesalzener geeigneter Passwort-Hash",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Base64 allein",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Gemeinsamer ungesalzener MD5-Hash",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Zweck einer Schutzbedarfsanalyse?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Jede Gefahr vollständig ausschließen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Hardwarepreise vergleichen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle Systeme gleich einstufen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Erforderliches Schutzniveau bestimmen",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Daten sind personenbezogen?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Reine CPU-Taktfrequenz",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Anonymisierte Statistik ohne Personenbezug",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Name mit zuordenbarer Kundennummer",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Personenbezogene E-Mail-Adresse",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet Datenminimierung?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Daten unbegrenzt speichern",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur zwecknotwendige personenbezogene Daten verarbeiten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Backups grundsätzlich verbieten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle verfügbaren Daten sammeln",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein geeignetes Mittel gegen bekannte Software-Schwachstellen?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Passwort öffentlich machen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Sicherheitsupdates",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Bildschirm sperren allein",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dateien umbenennen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was sollte ein Backup-Konzept enthalten?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Keine Verantwortlichkeiten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur eine Kopie auf dem Originaldatenträger",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Aufbewahrungsregeln",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Wiederherstellungstests",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Unterschied zwischen Hashing und Verschlüsselung?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Beide garantieren Verfügbarkeit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Hashing ist stets umkehrbar",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Verschlüsselung ist mit passendem Schlüssel umkehrbar",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Beide benötigen zwingend denselben Schlüssel",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme schützt einen unbeaufsichtigten Arbeitsplatz?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Bildschirm sperren",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Browser minimieren",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Passwort auf den Tisch legen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Monitor ausschalten ohne Sperre",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist Social Engineering?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Manipulation von Menschen zur Erlangung von Zugriff oder Informationen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Netzwerksegmentierung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatische Speicherbereinigung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Entwurf relationaler Tabellen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Reaktion ist bei verdächtigem Sicherheitsvorfall sinnvoll?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Spuren absichtlich löschen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Vorfall nach Meldeprozess melden",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Beweise nach Vorgabe sichern",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Verdächtige Anhänge weiterverteilen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Aussage zur DSGVO ist richtig?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Unternehmen sind grundsätzlich ausgenommen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle Daten müssen öffentlich sein",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Einwilligung ist immer die einzige Rechtsgrundlage",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Personenbezogene Verarbeitung benötigt eine Rechtsgrundlage",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme reduziert physische Zugriffsrisiken?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Öffentliche Schlüsselablage",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Gemeinsame unkontrollierte Zutrittskarte",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Offene Serverraumtür",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Zutrittskontrolle zum Serverraum",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was kann eine digitale Signatur bei korrekter Prüfung unterstützen?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Automatische Datenlöschung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Authentizitätsprüfung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Integritätsprüfung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Garantierte Geheimhaltung des Inhalts",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Aussage trifft auf ein Restrisiko zu?",
+    "Category": "Lernfeld 04",
+    "Answers": [
+      {
+        "Caption": "Es ist identisch mit Anschaffungskosten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Es ist immer null",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Es darf nie dokumentiert werden",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Es kann nach Schutzmaßnahmen verbleiben",
+        "IsCorrect": true
+      }
+    ]
+  }
+]

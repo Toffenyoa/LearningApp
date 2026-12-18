@@ -1,0 +1,552 @@
+[
+  {
+    "Caption": "Was ist Usability?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Gebrauchstauglichkeit im Nutzungskontext",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur optische Schönheit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Serverleistung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Codeumfang",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme unterstützt Barrierefreiheit?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Beschriftung von Eingabefeldern",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Information ausschließlich durch Farbe",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Tastaturbedienbarkeit",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Unbeschriftete Schaltflächen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Wireframe?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Produktionsserver",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Fertige Datenbank",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Schematischer Entwurf einer Oberfläche",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Verschlüsseltes Netzwerkpaket",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Prototyp?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Frühes Modell zur Erprobung einer Lösung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ein Lizenzschlüssel",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein SQL-Index",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Immer fertige Produktionssoftware",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Rückmeldung hilft nach einem Formularfehler?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Konkrete Meldung am betroffenen Feld",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur Fehler ohne Erklärung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Stilles Löschen aller Eingaben",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Unverständlicher Stacktrace für Nutzer",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist responsive Gestaltung?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Anpassung an unterschiedliche Bildschirmgrößen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Feste Pixelbreite für jedes Gerät",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ausschließlich Desktopbedienung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatische Datenbankoptimierung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Vorteil konsistenter Bedienelemente?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Geringerer Lernaufwand",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Garantiert keine Programmfehler",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Keine Dokumentation nötig",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Keine Nutzertests nötig",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet MVC?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Model View Controller",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Multiple View Connection",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Memory Virtual Cache",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Main Value Compiler",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Aufgabe hat die View im MVC-Muster typischerweise?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Passwort-Hashing",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Netzwerkrouting",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Darstellung von Informationen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Dauerhafte Speicherung aller Daten",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist Data Binding?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Physisches Verbinden von Kabeln",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dateiverschlüsselung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Verknüpfung von Daten und Oberflächeneigenschaften",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "SQL-Transaktion",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein UI-Ereignis?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Ein IP-Paket zwingend",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein Compilerflag",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Beispielsweise das Anklicken einer Schaltfläche",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ein Primärschlüssel",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Warum sollte lange I/O-Arbeit den UI-Thread nicht blockieren?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Damit die Oberfläche bedienbar bleibt",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Damit SQL keine Indizes benötigt",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Damit RAM nicht mehr benötigt wird",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Damit alle Fehler verschwinden",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was gehört zu einem Usability-Test?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Nur CPU-Benchmark",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Beobachtung von Nutzern",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur Quellcodezeilen zählen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Repräsentative Aufgaben",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche HTML-Elemente haben native interaktive Semantik?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "div ohne weitere Attribute",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "button",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "span ohne weitere Attribute",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "input",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Aufgabe hat CSS?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Datenbanktransaktionen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Serverauthentifizierung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Gestaltung von Weboberflächen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "DNS-Auflösung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was verbessert Lesbarkeit?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Angemessene Schriftgröße",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Unnötig kleine Schrift",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ausreichender Kontrast",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Text in Hintergrundfarbe",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Warum ist serverseitige Validierung trotz UI-Validierung notwendig?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "UI-Validierung ist technisch unmöglich",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Clients können umgangen oder manipuliert werden",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Alle Clients sind vertrauenswürdig",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Server können keine Eingaben lesen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Information sollte ein Ladeindikator vermitteln?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Dass ein Vorgang garantiert erfolgreich ist",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dass alle Daten gelöscht wurden",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dass eine Verarbeitung läuft",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Dass kein Netzwerk genutzt wird",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine sinnvolle Bestätigung bei irreversibler Löschung?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Konkrete Benennung der Folgen vor Ausführung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Anzeige eines beliebigen Fehlers",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatisches Bestätigen ohne Nutzeraktion",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Verstecken der Löschfunktion nach Ausführung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahmen unterstützen Internationalisierung?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Alle Texte fest in Logik einbauen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Texte in Ressourcen auslagern",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Lokale Zahlen- und Datumsformate berücksichtigen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur eine feste Datumsdarstellung erzwingen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet Fokusreihenfolge?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "CPU-Ausführungsreihenfolge",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Reihenfolge der HTTP-Header",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Sortierung der Datenbanktabellen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Reihenfolge der per Tastatur erreichbaren Elemente",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Vorteil eines Layoutcontainers?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Garantierte Barrierefreiheit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatische Backendauthentifizierung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ersetzung aller Tests",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Anordnung von Elementen anhand definierter Regeln",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Information sollte ein Passwortfeld standardmäßig schützen?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "IP-Adresse des Servers",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dateigröße",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Sichtbarkeit eingegebener Zeichen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Bildschirmauflösung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was sollte bei einer leeren Ergebnisliste angezeigt werden?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Eine zufällige Ergebnisliste",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein falscher Erfolg mit erfundenen Daten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Verständlicher Leerzustand",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Zwingend ein Serverfehler",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Kriterien helfen bei der Bewertung eines UI-Entwurfs?",
+    "Category": "Lernfeld 10a",
+    "Answers": [
+      {
+        "Caption": "Fehlerhäufigkeit bei Nutzung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Anzahl der verwendeten Farben allein",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dateiname des Entwurfs",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Aufgabenerfolg",
+        "IsCorrect": true
+      }
+    ]
+  }
+]

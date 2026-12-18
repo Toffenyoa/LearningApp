@@ -1,0 +1,552 @@
+[
+  {
+    "Caption": "Was beschreibt ein Lastenheft typischerweise?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Anforderungen aus Auftraggebersicht",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur Quellcode",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Testprotokolle",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Konkrete Implementierung jeder Methode",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was beschreibt ein Pflichtenheft typischerweise?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Nur fertige Binärdateien",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur private Wünsche der Entwickler",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Geplante Umsetzung der Anforderungen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur Rechnungsnummern",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine funktionale Anforderung?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Verfügbarkeit von 99,9 Prozent",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Antwortzeit unter zwei Sekunden",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Das System ermöglicht Benutzeranmeldung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Maximaler Speicherverbrauch",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine nichtfunktionale Anforderung?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Antwortzeit unter zwei Sekunden bei definierter Last",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "System speichert Testergebnisse",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Benutzer kann Fragen beantworten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Administrator kann Fragen anlegen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Akzeptanzkriterium?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Beliebige Entwicklermeinung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Überprüfbare Bedingung für die Erfüllung einer Anforderung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ein ungeprüftes Versprechen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein zufälliger Variablenname",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was zeigt ein Gantt-Diagramm?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Zeitliche Lage und Dauer von Vorgängen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Netzwerkpakete",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Objektattribute ausschließlich",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Relationale Fremdschlüssel",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist der kritische Pfad eines Projektplans?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Längster abhängiger Vorgangspfad, der die Mindestprojektdauer bestimmt",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Teuerster Einzelposten zwingend",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Kürzester beliebiger Vorgang",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alphabetische Aufgabenfolge",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Meilenstein?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Ein SQL-Constraint",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Eine Programmiersprache",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Beliebige mehrwöchige Tätigkeit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Definiertes Ereignis ohne eigene Dauer",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist Scope Creep?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Unkontrollierte Erweiterung des Projektumfangs",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Codeformatierung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Geplante Abnahme",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Reguläre Datensicherung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Product Backlog in Scrum?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Liste aller Mitarbeiterpasswörter",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Fertiger Quellcode",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Unveränderlicher Vertrag",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Geordnete Liste der benötigten Produktarbeit",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Verantwortung hat der Product Owner in Scrum?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Zuweisung jeder einzelnen Entwickleraufgabe zwingend",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Maximierung des Produktwerts",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Wirksames Product-Backlog-Management",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Alle Tests persönlich durchführen müssen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Sprint Review?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Gemeinsame Inspektion des Sprint-Ergebnisses und Anpassung weiterer Arbeit",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Verpflichtende Einzelprüfung aller Entwickler",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Tägliche Zeiterfassung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ausschließlich interne Prozessreflexion",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine Sprint Retrospektive?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Reflexion und Verbesserung der Zusammenarbeit und Arbeitsweise",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Verkaufsgespräch",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ausschließlich Produktdemo",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Datenbankmigration",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Angaben gehören in eine Risikobewertung?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Lieblingsfarbe des Teams",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Auswirkung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Zufällige Dateiendung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Eintrittswahrscheinlichkeit",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Ein Entwickler arbeitet 40 Stunden zu 60 Euro pro Stunde. Personalkosten?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "2400 Euro",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "100 Euro",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "24000 Euro",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "600 Euro",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Ein Projekt kostet 6000 Euro und spart jährlich 2000 Euro. Statische Amortisationsdauer ohne weitere Effekte?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "2 Jahre",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "4 Jahre",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "3 Jahre",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "12 Jahre",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Nutzen einer gewichteten Entscheidungsmatrix?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Jede Entscheidung automatisch richtig machen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alternativen anhand priorisierter Kriterien vergleichen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Kostenberechnung grundsätzlich ersetzen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Objektivität unabhängig von gewählten Kriterien garantieren",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Dokumentation unterstützt den späteren Betrieb?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Konfigurationsbeschreibung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Installationsanleitung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Unkommentierte zufällige Screenshots",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Klartextpasswörter",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Abnahmetest?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Nur Compilerprüfung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Test einer privaten Hilfsmethode",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Prüfung vereinbarter Anforderungen aus Abnahmesicht",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Beliebiger Geschwindigkeitstest",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Rollback-Plan?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Liste neuer Bildschirmfarben",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ersatz für alle Tests",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Plan zur endgültigen Löschung aller Backups",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Vorgehen zur Rückkehr zu einem vorherigen funktionsfähigen Stand",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was sollte bei einer Datenbankmigration berücksichtigt werden?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Kompatibilität und Datenintegrität",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ungeprüftes Löschen der Produktionsdaten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Verzicht auf Testmigrationen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Sicherung und Wiederherstellung",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet Traceability im Anforderungsmanagement?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Nachvollziehbare Zuordnung zwischen Anforderungen und Umsetzung oder Tests",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Verschlüsselung aller Dokumente",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Verfolgung privater Nutzer ohne Zweck",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatische IP-Vergabe",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was gehört in einen Soll-Ist-Vergleich am Projektende?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Erfinden erfüllter Anforderungen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Analyse relevanter Abweichungen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Vergleich geplanter und erreichter Ergebnisse",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Verbergen aller Mehrkosten",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme erleichtert Wartbarkeit nach Übergabe?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Hartcodierte geheime Zugangsdaten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nachvollziehbare Architekturentscheidungen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Unnötige Abhängigkeiten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatisierte Tests",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist bei einer kundenspezifischen Softwareübergabe sinnvoll?",
+    "Category": "Lernfeld 12a",
+    "Answers": [
+      {
+        "Caption": "Alle Installationsinformationen löschen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Fehlerfreiheit ohne Prüfung versprechen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Einweisung der Anwender",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Abnahme und offene Punkte dokumentieren",
+        "IsCorrect": true
+      }
+    ]
+  }
+]

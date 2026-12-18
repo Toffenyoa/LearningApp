@@ -1,0 +1,30 @@
+{
+  "categories": [
+    {
+      "name": "Networking",
+      "questions": [
+        {
+          "question": "Which protocol is commonly used to transfer web pages?",
+          "answers": [
+            {
+              "text": "HTTP",
+              "correct": true
+            },
+            {
+              "text": "SMTP",
+              "correct": false
+            },
+            {
+              "text": "FTP",
+              "correct": false
+            },
+            {
+              "text": "SSH",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

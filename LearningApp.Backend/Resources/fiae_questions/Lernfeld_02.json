@@ -1,0 +1,552 @@
+[
+  {
+    "Caption": "Welche Komponente speichert laufende Programme flüchtig?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "SSD",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Netzteil",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "RAM",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "ROM",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Kriterien sind bei der Auswahl eines Arbeitsplatzrechners relevant?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Farbe des Versandkartons",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Zufällige Seriennummer",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Gesamtkosten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Anwendungsanforderungen",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine Aufgabe des Betriebssystems?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Speicher verwalten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Papier herstellen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Prozesse verwalten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Netzspannung erzeugen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Vorteile bietet eine SSD gegenüber einer HDD typischerweise?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Garantiert niedrigere Kosten pro GB",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Keine beweglichen Teile",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Geringere Zugriffszeit",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Unbegrenzte Schreibzyklen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was entspricht 1 GiB?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "1024 MiB",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "1000 MiB",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "1024 Byte",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "1000 KiB",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Dezimalzahl entspricht binär 101101?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "46",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "45",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "53",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "43",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Dezimalzahl entspricht hexadezimal FF?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "255",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "512",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "127",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "256",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Ein Gerät benötigt 100 W für 8 Stunden. Wie viel Energie verbraucht es?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "0,8 kWh",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "8 kWh",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "80 kWh",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "800 kWh",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was schützt eine USV bei kurzem Stromausfall?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Vor jedem Datenverlust",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Vor SQL-Injection",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Versorgung angeschlossener Geräte",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Vor Phishing",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahmen verbessern Ergonomie?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Blendfreier Bildschirm",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Dauerhaft verdrehte Sitzhaltung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Einstellbarer Stuhl",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Maximale Bildschirmhelligkeit unabhängig vom Umfeld",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was bedeutet TCO?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Nur Kaufpreis",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Stromkosten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur Lizenzgebühr",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Gesamtkosten über den betrachteten Nutzungszeitraum",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Ein Rechner kostet 900 Euro, Wartung jährlich 100 Euro. TCO nach drei Jahren ohne weitere Kosten?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "1000 Euro",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "1200 Euro",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "900 Euro",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "1300 Euro",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Anschlüsse übertragen typischerweise digitale Bildsignale?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "HDMI",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "RJ11",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "DisplayPort",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "3,5-mm-Audioklinke",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahmen schützen Bauteile vor elektrostatischer Entladung?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Geerdetes ESD-Armband nach Vorgabe",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Geeigneter ESD-Arbeitsplatz",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Berühren von Kontakten ohne Schutz",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Reiben an Kunstfasern",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ermöglicht Virtualisierung?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Stromversorgung ohne Hardware",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Unbegrenzten physischen RAM",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatische Fehlerfreiheit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Mehrere virtuelle Systeme auf einem Host",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Lizenzpflicht ist bei Softwarebeschaffung zu prüfen?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Länge des Dateinamens",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nutzungsbedingungen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Erlaubte Anzahl von Installationen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Farbe des Icons",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was gehört zur Abnahme eines Arbeitsplatzes?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Löschen aller Kundendaten ohne Auftrag",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Dokumentation der Übergabe",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Funktionstest",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Deaktivieren aller Sicherheitsmaßnahmen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Einheit misst elektrische Leistung?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Ohm",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Volt",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ampere",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Watt",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Bei 12 V und 2 A beträgt die elektrische Leistung?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "120 W",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "24 W",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "14 W",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "6 W",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Vorteil standardisierter Arbeitsplatzkonfigurationen?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Reproduzierbare Einrichtung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Einfachere Wartung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Garantiert keine Hardwaredefekte",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Keine Sicherheitsupdates nötig",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Funktion hat ein Gerätetreiber?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Datenbank normalisieren",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Kommunikation zwischen Betriebssystem und Hardware ermöglichen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Verträge abschließen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Netzspannung erhöhen",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist bei einem Angebotsvergleich sinnvoll?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Nettopreis mit Bruttopreis ungeprüft vergleichen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Gewichtete Kriterien nutzen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur die erste Position betrachten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Lieferumfang vergleichen",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Komponente führt Maschinenbefehle aus?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Monitor",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Netzteil",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "CPU",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Tastatur",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Maßnahme schützt Daten bei Verlust eines ausgeschalteten Notebooks?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Umbenennen des Benutzerkontos",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Vollständige Datenträgerverschlüsselung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Höhere Bildschirmauflösung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Größerer Akku",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was sollte vor einer Betriebssystem-Neuinstallation geprüft werden?",
+    "Category": "Lernfeld 02",
+    "Answers": [
+      {
+        "Caption": "Hardwarekompatibilität",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Lieblingsfarbe des Administrators",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Anzahl der Desktop-Hintergründe",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Datensicherung",
+        "IsCorrect": true
+      }
+    ]
+  }
+]

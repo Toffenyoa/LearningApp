@@ -1,0 +1,73 @@
+CREATE DATABASE IF NOT EXISTS learningapp;
+USE learningapp;
+
+CREATE USER if NOT EXISTS 'LearningAppUser'@'localhost'
+IDENTIFIED BY '1234';
+
+GRANT SELECT, INSERT, UPDATE, DELETE
+ON learningapp.*
+TO 'LearningAppUser'@'localhost';
+
+CREATE TABLE if not exists questions(
+	`ID` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+	`Question_Text` VARCHAR(1024) NOT NULL
+);
+
+CREATE TABLE if not exists users(
+	`ID` INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+	`Name` VARCHAR(64) NOT NULL,
+	`EMail` VARCHAR(64) NOT NULL,
+	`PWD_Hash` VARCHAR(256) NOT NULL,
+	UNIQUE(`Name`),
+	UNIQUE(`EMail`)
+);
+
+CREATE TABLE IF NOT EXISTS users_questions(
+	`User_ID` INT,
+	`Question_ID` INT,
+	`Score` INT NOT NULL DEFAULT 0,
+	`Attempts` INT NOT NULL DEFAULT 0,
+	`Correct` INT NOT NULL DEFAULT 0,
+	FOREIGN KEY (`Question_ID`) REFERENCES questions(`ID`),
+	FOREIGN KEY (`User_ID`) REFERENCES users(`ID`),
+	PRIMARY KEY (`User_ID`, `Question_ID`),
+	CHECK (`Attempts` >= 0),
+	CHECK (`Correct` >= 0),
+	CHECK (`Correct` <= `Attempts`),
+	CHECK (`Score` BETWEEN 0 AND 100)
+);
+
+CREATE TABLE IF NOT EXISTS answers(
+	`ID` INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+	`Question_ID` INT NOT NULL,
+	`Slot` INT NOT NULL,
+	`Answer_Text` VARCHAR(512) NOT NULL,
+	`Answer_Value` BOOLEAN NOT NULL,
+	FOREIGN KEY (`Question_ID`) REFERENCES questions(`ID`),
+	UNIQUE(`ID`, `Question_ID`)
+);
+
+CREATE TABLE IF NOT EXISTS tests(
+	`ID` INT NOT NULL PRIMARY KEY AUTO_INCREMENT,
+	`User_ID` INT NOT NULL,
+	`Score` INT NOT NULL,
+	FOREIGN KEY (`User_ID`) REFERENCES users(`ID`)
+);
+
+CREATE TABLE IF NOT EXISTS tests_questions(
+	`Test_ID` INT,
+	`Question_ID` INT,
+	`Slot` INT NOT NULL,
+	PRIMARY KEY (`Test_ID`, `Question_ID`),
+	FOREIGN KEY (`Test_ID`) REFERENCES tests(`ID`),
+	FOREIGN KEY (`Question_ID`) REFERENCES questions(`ID`)
+);
+
+CREATE TABLE IF NOT EXISTS tests_questions_answers(
+	`Test_ID` INT,
+	`Question_ID` INT,
+	`Answer_ID` INT,
+	PRIMARY KEY (`Test_ID`,`Question_ID`,`Answer_ID`),
+	FOREIGN KEY (`Test_ID`,`Question_ID`) REFERENCES tests_questions(`Test_ID`,`Question_ID`),
+	FOREIGN KEY (`Answer_ID`,`Question_ID`) REFERENCES answers(`ID`,`Question_ID`)
+);

@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             Shell.BackgroundColor="#3F3F3F"
+             Shell.NavBarIsVisible="True"
+             Shell.ForegroundColor="White"
+             Shell.TitleColor="White"
+             x:Class="LearningApp.Frontend.MainPage">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem 
+            Text="Settings" 
+            Order="Primary"/>
+        
+        <ToolbarItem 
+            Text="DarkMode" 
+            Order="Secondary"/>
+        
+        <ToolbarItem 
+            Text="Settings" 
+            Order="Secondary"/>
+    </ContentPage.ToolbarItems>
+    
+    <ScrollView>
+        <VerticalStackLayout
+            Margin="0,0,0,0"
+            Padding="30"
+            Spacing="25" BackgroundColor="#2F2F2F">
+            <Image
+                Source="eier.jpg"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="Eier, wir brauchen Eier!" />
+
+            <Label
+                Text="Backend communication!"
+                Style="{StaticResource Headline}"
+                TextColor="#DDDDDD"                
+                SemanticProperties.HeadingLevel="Level1" />
+
+            <Entry
+                x:Name="MessageEntry"
+                TextColor="#DDDDDD"
+                Placeholder="Enter your message" />
+            <HorizontalStackLayout 
+                Padding="30"
+                Spacing="30"
+                HorizontalOptions="Center">
+                
+                <Button
+                    x:Name="SendToBackendBtn"
+                    Text="Send Message" 
+                    SemanticProperties.Hint="Send Message to Backend"
+                    Clicked="SendToBackendBtnClicked"
+                    HorizontalOptions="Start" />
+
+                <Button
+                    x:Name="SendJsonToBackendBtn"
+                    Text="Send Json" 
+                    SemanticProperties.Hint="Send Json-Text to Backend"
+                    Clicked="SendJsonToBackendBtnClicked"
+                    HorizontalOptions="End" />
+                
+            </HorizontalStackLayout>
+            <Label
+                x:Name="ResponseLabel"
+                Text=""
+                TextColor="#DDDDDD"
+                Style="{StaticResource SubHeadline}"
+                
+                SemanticProperties.HeadingLevel="Level2"
+                SemanticProperties.Description="Responses are important, u should know!"
+                FontAutoScalingEnabled="True" 
+                HorizontalOptions="Fill" 
+                HorizontalTextAlignment="Start" />
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

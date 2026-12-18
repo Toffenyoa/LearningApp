@@ -1,0 +1,552 @@
+[
+  {
+    "Caption": "Was ist ein Primärschlüssel?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Sortierreihenfolge",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Beliebiger Tabellenname",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Eindeutiger Identifikator eines Datensatzes",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Passwort der Datenbank",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was bewirkt ein Fremdschlüssel?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Er verschlüsselt Tabellen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Er sichert referenzielle Integrität",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Er löscht stets die Zieltabelle",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Er ersetzt alle Indizes",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche SQL-Anweisung liest Daten?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "INSERT",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "SELECT",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "DELETE",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "UPDATE",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Klausel filtert einzelne Zeilen vor der Gruppierung?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "ORDER BY",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "WHERE",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "GROUP BY",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "HAVING",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was liefert COUNT(*)?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Summe aller IDs",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Größe in Byte",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Anzahl der Spalten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Anzahl der Ergebniszeilen",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was bewirkt DISTINCT?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Erstellt einen Primärschlüssel",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Entfernt doppelte Ergebniszeilen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Löscht Duplikate aus der Basistabelle",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Sortiert zwingend aufsteigend",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche SQL-Anweisung ändert bestehende Datensätze?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "GRANT",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "CREATE",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "UPDATE",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "SELECT",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was bewirkt NOT NULL?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Werte müssen positiv sein",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "NULL-Werte sind nicht erlaubt",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Leere Strings sind immer verboten",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Werte müssen eindeutig sein",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Ziel der Normalisierung?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Fremdschlüssel grundsätzlich vermeiden",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Änderungsanomalien vermeiden",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Alle Tabellen zusammenführen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Redundanz reduzieren",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Wie wird eine n:m-Beziehung relational typischerweise umgesetzt?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Durch eine einzige boolesche Spalte",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Durch Löschen einer Entität",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Durch eine Zuordnungstabelle",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Durch einen zufälligen Index",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was prüft ein INNER JOIN?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Nur Spaltennamen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle linken Zeilen unabhängig von Treffern",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Passende Zeilen gemäß Join-Bedingung",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur NULL-Werte",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was liefert ein LEFT JOIN bei fehlendem rechten Treffer?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Linke Zeile mit NULL für rechte Spalten",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Eine zufällige rechte Zeile",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Eine Fehlermeldung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Keine linke Zeile",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Klausel filtert aggregierte Gruppen?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "WHERE",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "HAVING",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "FROM",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "VALUES",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Eigenschaft hat eine atomare Transaktion?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Jede Änderung wird zwingend einzeln gespeichert",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Sie benötigt keine Datenbank",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Sie kann nie fehlschlagen",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Alle Änderungen oder keine",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was schützt gegen SQL-Injection bei Werten?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Umbenennen der Tabelle",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ausblenden der Eingabe",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Stringverkettung mit Benutzereingaben",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Parametrisierte Abfragen",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist eine Variable?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Immer eine Konstante",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Ein Netzwerkprotokoll",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Benannter Speicher beziehungsweise Bindung für einen Wert",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Ein Datenbankserver",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Kontrollstruktur wiederholt Anweisungen?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Klassendeklaration allein",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Schleife",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Einzelne Zuweisung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Importanweisung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Was liefert 17 modulo 5?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "3",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "12",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "2",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "5",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Wann ist A AND B wahr?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Immer",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Wenn beide falsch sind",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Wenn genau einer wahr ist",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Wenn beide Operanden wahr sind",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was ist ein Vorteil von Funktionen?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Keine Tests mehr nötig",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Garantierte Fehlerfreiheit",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Wiederverwendbarkeit",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Strukturierung von Logik",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Aufgabe hat ein Debugger?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Automatisch alle Anforderungen ermitteln",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Programmzustand untersuchen",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Hardware reparieren",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Haltepunkte setzen",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was prüft ein Grenzwerttest bei erlaubten Werten 1 bis 100 sinnvollerweise?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "0 und 1",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Nur 42",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Nur 50",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "100 und 101",
+        "IsCorrect": true
+      }
+    ]
+  },
+  {
+    "Caption": "Was bewirkt ein UNIQUE-Constraint auf einer nicht-nullbaren Spalte?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "Keine negativen Werte",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Keine doppelten Werte",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "Automatische Verschlüsselung",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "Automatische Nummerierung",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Aussage zu NULL in SQL stimmt?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "= NULL ist ein zuverlässiger Nulltest",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "NULL entspricht immer leerem String",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "IS NULL prüft auf fehlenden Wert",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "NULL entspricht immer 0",
+        "IsCorrect": false
+      }
+    ]
+  },
+  {
+    "Caption": "Welche Abfrage liefert die größte Punktzahl?",
+    "Category": "Lernfeld 05",
+    "Answers": [
+      {
+        "Caption": "SELECT MIN(Score) FROM Tests",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "SELECT COUNT(Score) FROM Tests",
+        "IsCorrect": false
+      },
+      {
+        "Caption": "SELECT MAX(Score) FROM Tests",
+        "IsCorrect": true
+      },
+      {
+        "Caption": "SELECT SUM(Score) FROM Tests",
+        "IsCorrect": false
+      }
+    ]
+  }
+]
